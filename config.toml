@@ -1,0 +1,27 @@
+[project]
+# Whether to enable telemetry (default: true)
+enable_telemetry = false
+
+[UI]
+# Name of the app
+name = "Local Qwen Chat"
+# Description of the app
+description = "A local chat interface for the qwen2.5-coder:1.5b model"
+# Show the readme above the chat
+show_readme_as_default = false
+
+[UI.theme]
+# Default theme
+default = "dark"
+# Light theme settings
+light = {}
+# Dark theme settings
+dark = {}
+
+[UI.custom_css]
+# Custom CSS file path
+file = "./assets/style.css"
+
+[meta]
+# Version of the configuration
+version = "1.0.0"

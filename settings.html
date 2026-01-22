@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সেটিংস ও পারসোনা ম্যানেজমেন্ট</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .form-group {
+            margin: 20px 0;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 5px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+        .btn-save {
+            background: #2ecc71;
+        }
+        .btn-save:hover {
+            background: #27ae60;
+        }
+        .btn-cancel {
+            background: #e74c3c;
+        }
+        .btn-cancel:hover {
+            background: #c0392b;
+        }
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .persona-list {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .persona-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .persona-actions {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚙️ সেটিংস ও পারসোনা ম্যানেজমেন্ট</h1>
+        
+        <form id="personaForm">
+            <div class="form-group">
+                <label for="name">আপনার নাম:</label>
+                <input type="text" id="name" name="name" placeholder="আপনার নাম লিখুন">
+            </div>
+            
+            <div class="form-group">
+                <label>পারসোনার ধরন:</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="friendly" name="personality" value="friendly" checked>
+                        <label for="friendly">বন্ধুতোপাদ ও সহজাত</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="professional" name="personality" value="professional">
+                        <label for="professional">পেশাদার ও ঔপচারিক</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="humorous" name="personality" value="humorous">
+                        <label for="humorous">হাস্যরসপূর্ণ ও হালকা</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>যোগাযোগের ধরন:</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="formal" name="communication" value="formal" checked>
+                        <label for="formal">ঔপচারিক (আপনি হিসেবে)</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="casual" name="communication" value="casual">
+                        <label for="casual">অনৌপচারিক (তুমি হিসেবে)</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="balanced" name="communication" value="balanced">
+                        <label for="balanced">ভারসাম্যপূর্ণ</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="interests">আপনার আগ্রহের বিষয় (কমা দিয়ে আলাদা করুন):</label>
+                <textarea id="interests" name="interests" placeholder="প্রোগ্রামিং, সঙ্গীত, খেলাধুলা"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="language">ভাষা পছন্দ:</label>
+                <select id="language" name="language">
+                    <option value="bn">বাংলা</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button type="submit" class="btn btn-save">সংরক্ষণ করুন</button>
+                <a href="http://localhost:8000" class="btn">চ্যাটে ফিরুন</a>
+                <button type="reset" class="btn btn-cancel">বাতিল করুন</button>
+            </div>
+        </form>
+        
+        <div class="persona-list">
+            <h2>আপনার পারসোনা তথ্য</h2>
+            <div class="persona-item">
+                <strong>নাম:</strong> <span id="displayName">সেট করা হয়নি</span><br>
+                <strong>পারসোনা:</strong> <span id="displayPersonality">সেট করা হয়নি</span><br>
+                <strong>যোগাযোগের ধরন:</strong> <span id="displayCommunication">সেট করা হয়নি</span><br>
+                <strong>আগ্রহ:</strong> <span id="displayInterests">সেট করা হয়নি</span><br>
+                <strong>ভাষা:</strong> <span id="displayLanguage">সেট করা হয়নি</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Load saved preferences if available
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedPrefs = localStorage.getItem('userPreferences');
+            if (savedPrefs) {
+                const prefs = JSON.parse(savedPrefs);
+                document.getElementById('name').value = prefs.name || '';
+                document.querySelector(`input[name="personality"][value="${prefs.personality || 'friendly'}"]`).checked = true;
+                document.querySelector(`input[name="communication"][value="${prefs.communication_style || 'formal'}"]`).checked = true;
+                document.getElementById('interests').value = prefs.interests ? prefs.interests.join(', ') : '';
+                document.getElementById('language').value = prefs.language_preference || 'bn';
+                
+                updateDisplay(prefs);
+            }
+        });
+
+        document.getElementById('personaForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                personality: document.querySelector('input[name="personality"]:checked').value,
+                communication_style: document.querySelector('input[name="communication"]:checked').value,
+                interests: document.getElementById('interests').value.split(',').map(i => i.trim()).filter(i => i),
+                language_preference: document.getElementById('language').value
+            };
+            
+            // Save to localStorage (in a real app, this would go to the backend)
+            localStorage.setItem('userPreferences', JSON.stringify(formData));
+            
+            alert('আপনার পছন্দগুলি সংরক্ষিত হয়েছে!');
+            updateDisplay(formData);
+        });
+
+        function updateDisplay(data) {
+            document.getElementById('displayName').textContent = data.name || 'সেট করা হয়নি';
+            document.getElementById('displayPersonality').textContent = getPersonalityText(data.personality);
+            document.getElementById('displayCommunication').textContent = getCommunicationText(data.communication_style);
+            document.getElementById('displayInterests').textContent = data.interests ? data.interests.join(', ') : 'সেট করা হয়নি';
+            document.getElementById('displayLanguage').textContent = data.language_preference === 'bn' ? 'বাংলা' : 'English';
+        }
+
+        function getPersonalityText(value) {
+            const map = {
+                'friendly': 'বন্ধুতোপাদ ও সহজাত',
+                'professional': 'পেশাদার ও ঔপচারিক',
+                'humorous': 'হাস্যরসপূর্ণ ও হালকা'
+            };
+            return map[value] || value;
+        }
+
+        function getCommunicationText(value) {
+            const map = {
+                'formal': 'ঔপচারিক (আপনি হিসেবে)',
+                'casual': 'অনৌপচারিক (তুমি হিসেবে)',
+                'balanced': 'ভারসাম্যপূর্ণ'
+            };
+            return map[value] || value;
+        }
+    </script>
+</body>
+</html>

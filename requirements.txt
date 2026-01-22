@@ -1,0 +1,6 @@
+flask==3.0.3
+flask-cors==4.0.1
+chainlit==1.1.300
+ollama==0.3.3
+langchain-community==0.2.13
+langchain-core==0.2.31

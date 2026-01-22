@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>জোম্বিকোডার সিস্টেম ডকুমেন্টেশন - ZombieCoder System Documentation</title>
+    <style>
+        body {
+            font-family: 'Noto Sans Bengali', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        h1 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .section {
+            margin: 30px 0;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            background: #f8f9fa;
+            border-radius: 0 8px 8px 0;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 2px solid #3498db;
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .center-btn {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            background: #e8f4fd;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        .status-good {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .status-issue {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .status-pending {
+            color: #f39c12;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>জোম্বিকোডার - যেখানে কোড ও কথা বলে</h1>
+        
+        <div class="highlight">
+            <h2>সিস্টেমের সারসংক্ষেপ - System Overview</h2>
+            <p><strong>জোম্বিকোডার</strong> হল একটি লোকাল-ফার্স্ট এআই সহায়ক যা দ্রুত কোড সমাধান এবং নিরাপদ, নৈতিক অপারেশনের জন্য ডিজাইন করা হয়েছে। নির্মাতা: সাহোন স্রাবন, ডেভেলপার জোন।</p>
+        </div>
+
+        <div class="section">
+            <h2>🎯 বর্তমান সিস্টেম অবস্থা - Current System Status</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>সিস্টেম স্ট্যাটাস - System Status</h3>
+                    <ul class="feature-list">
+                        <li>✅ <strong>নেক্সটজেএস ১৬</strong>: সক্রিয় (Active)</li>
+                        <li>✅ <strong>ওলামা এআই</strong>: সংযুক্ত (Connected)</li>
+                        <li>✅ <strong>স্ট্রিমিং</strong>: অসম্পূর্ণ (Incomplete)</li>
+                        <li>✅ <strong>পারসোনা সিস্টেম</strong>: কার্যকর (Functional)</li>
+                        <li>✅ <strong>ডেটাবেস</strong>: SQLite ব্যবহার (Using SQLite)</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>প্রযুক্তি স্ট্যাক - Tech Stack</h3>
+                    <ul class="feature-list">
+                        <li>⚛️ <strong>React ১৮+</strong> (ক্লায়েন্ট সাইড)</li>
+                        <li>🌐 <strong>নেক্সটজেএস ১৬</strong> (ফ্রেমওয়ার্ক)</li>
+                        <li>🤖 <strong>ওলামা এআই</strong> (এআই প্রদানকারী)</li>
+                        <li>💾 <strong>SQLite</strong> (ডেটাবেস)</li>
+                        <li>🎨 <strong>শেডিউল ইউআই</strong> (ইউআই কম্পোনেন্ট)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>⚙️ সিস্টেম কনফিগারেশন - System Configuration</h2>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>কনফিগারেশন - Configuration</th>
+                            <th>মান - Value</th>
+                            <th>স্ট্যাটাস - Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ওলামা হোস্ট - Ollama Host</td>
+                            <td>http://localhost:11434</td>
+                            <td class="status-good">কার্যকর - Functional</td>
+                        </tr>
+                        <tr>
+                            <td>নেক্সটজেএস পোর্ট - NextJS Port</td>
+                            <td>3000</td>
+                            <td class="status-good">কার্যকর - Functional</td>
+                        </tr>
+                        <tr>
+                            <td>ডেটাবেস ফাইল - Database File</td>
+                            <td>local-chatgpt.db</td>
+                            <td class="status-good">কার্যকর - Functional</td>
+                        </tr>
+                        <tr>
+                            <td>স্ট্রিমিং সাপোর্ট - Streaming Support</td>
+                            <td>সীমিত - Limited</td>
+                            <td class="status-issue">সমস্যা - Issue</td>
+                        </tr>
+                        <tr>
+                            <td>বাংলা সাপোর্ট - Bengali Support</td>
+                            <td>অংশগ্রহণকারী - Participatory</td>
+                            <td class="status-pending">উন্নতি প্রয়োজন - Improvement Needed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔄 স্ট্রিমিং সমস্যা - Streaming Issues</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>সমস্যার বিবরণ - Issue Description</h3>
+                    <ul class="feature-list">
+                        <li>❌ <strong>রিয়েক্টিভ স্ট্রিমিং</strong>: সম্পূর্ণ নয়</li>
+                        <li>❌ <strong>টুকরা টুকরা রেসপন্স</strong>: অনুপস্থিত</li>
+                        <li>❌ <strong>টাইপিং ইফেক্ট</strong>: বাস্তবায়ন করা হয়নি</li>
+                        <li>❌ <strong>রিয়েল-টাইম আপডেট</strong>: সীমিত সাপোর্ট</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>সমাধান প্রস্তাব - Solution Proposals</h3>
+                    <ul class="feature-list">
+                        <li>✅ <strong>ওলামা স্ট্রিম এপিআই</strong>: ব্যবহার করুন</li>
+                        <li>✅ <strong>সার্ভার সেন্ট ইভেন্ট</strong>: বাস্তবায়ন</li>
+                        <li>✅ <strong>ওয়েবসকেট কানেকশন</strong>: বিবেচনা করুন</li>
+                        <li>✅ <strong>টেক্সট ডিকোডিং</strong>: সঠিক পদ্ধতি ব্যবহার</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🗣️ বাংলা ভাষা স্পন্স সমস্যা - Bengali Language Spans Issue</h2>
+            
+            <div class="highlight">
+                <h3>বর্তমান সমস্যা - Current Problems</h3>
+                <ul class="feature-list">
+                    <li>❌ <strong>বাংলা অক্ষর ডিকোডিং</strong>: সঠিক নয়</li>
+                    <li>❌ <strong>ভাষা ডিটেকশন</strong>: অস্থায়ী পদ্ধতি</li>
+                    <li>❌ <strong>বাংলা টেক্সট রেন্ডারিং</strong>: সমস্যা রয়েছে</li>
+                    <li>❌ <strong>ইনপুট প্রসেসিং</strong>: সঠিক নয়</li>
+                </ul>
+            </div>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>কারণ - Causes</h3>
+                    <ul class="feature-list">
+                        <li>• ওলামা মডেলের বাংলা সাপোর্ট সীমিত</li>
+                        <li>• ইউনিকোড হ্যান্ডলিং সমস্যা</li>
+                        <li>• ফন্ট এবং লেআউট সমস্যা</li>
+                        <li>• টেক্সট এনকোডিং ইস্যু</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>সমাধান - Solutions</h3>
+                    <ul class="feature-list">
+                        <li>• বাংলা-বিশেষ মডেল ব্যবহার</li>
+                        <li>• ইউনিকোড নরমালাইজেশন</li>
+                        <li>• বাংলা ফন্ট সাপোর্ট</li>
+                        <li>• ভাষা ডিটেকশন উন্নত করা</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔧 উন্নতির পরামর্শ - Improvement Suggestions</h2>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ক্ষেত্র - Area</th>
+                            <th>বর্তমান অবস্থা - Current State</th>
+                            <th>উন্নতির পরামর্শ - Improvement Suggestion</th>
+                            <th>গুরুত্ব - Priority</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>স্ট্রিমিং</td>
+                            <td>অসম্পূর্ণ</td>
+                            <td>ওলামা স্ট্রিম এপিআই ব্যবহার, SSE বাস্তবায়ন</td>
+                            <td class="status-issue">উচ্চ - High</td>
+                        </tr>
+                        <tr>
+                            <td>বাংলা সাপোর্ট</td>
+                            <td>সীমিত</td>
+                            <td>বাংলা-বিশেষ মডেল, ইউনিকোড হ্যান্ডলিং</td>
+                            <td class="status-pending">মাঝারি - Medium</td>
+                        </tr>
+                        <tr>
+                            <td>ডেটাবেস</td>
+                            <td>কার্যকর</td>
+                            <td>স্কিমা অপটিমাইজেশন, ব্যাকআপ সিস্টেম</td>
+                            <td class="status-good">নিম্ন - Low</td>
+                        </tr>
+                        <tr>
+                            <td>ইউআই/ইউএক্স</td>
+                            <td>কার্যকর</td>
+                            <td>মোবাইল অপটিমাইজেশন, লোডিং ইন্ডিকেটর</td>
+                            <td class="status-good">মাঝারি - Medium</td>
+                        </tr>
+                        <tr>
+                            <td>সিকিউরিটি</td>
+                            <td>মৌলিক</td>
+                            <td>ইনপুট ভ্যালিডেশন, XSS প্রোটেকশন</td>
+                            <td class="status-pending">উচ্চ - High</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📊 পারফরম্যান্স মেট্রিক্স - Performance Metrics</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>রেসপন্স টাইম - Response Time</h3>
+                    <ul class="feature-list">
+                        <li>• গড় রেসপন্স: ২-৫ সেকেন্ড</li>
+                        <li>• স্ট্রিমিং ছাড়া রেসপন্স: দ্রুত</li>
+                        <li>• বাংলা প্রসেসিং: ধীর (ধীরে ধীরে উন্নতি)</li>
+                        <li>• মডেল লোডিং: ১-৩ সেকেন্ড</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>রিসোর্স ইউজেজ - Resource Usage</h3>
+                    <ul class="feature-list">
+                        <li>• মেমোরি: ৫০০MB-২GB (মডেল ভেদে)</li>
+                        <li>• CPU: ২০%-৮০% (লোড ভেদে)</li>
+                        <li>• ডিস্ক: কম (১০০MB লোকাল ডেটা)</li>
+                        <li>• নেটওয়ার্ক: লোকাল হোস্ট ব্যবহার</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🛠️ টেকনিক্যাল ডিটেইলস - Technical Details</h2>
+            
+            <div class="highlight">
+                <h3>পারসোনা ম্যানেজমেন্ট সিস্টেম - Persona Management System</h3>
+                <p>জোম্বিকোডার একটি উন্নত পারসোনা ম্যানেজমেন্ট সিস্টেম ব্যবহার করে যা এআই এজেন্টের বৈশিষ্ট্য, যোগাযোগ শৈলী, ভাষা পছন্দ এবং আগ্রহ অনুযায়ী কাস্টমাইজ করা যায়। প্রতিটি রেসপন্সে পারসোনা মেটাডেটা এবং মডেল তথ্য সহ পাঠানো হয়।</p>
+            </div>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>মেটাডেটা স্ট্রাকচার - Metadata Structure</h3>
+                    <pre style="background: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto;">
+{
+  "agent": "ZombieCoder",
+  "developer": "Sahon Srabon",
+  "organization": "Developer Zone",
+  "location": "Dhaka, Bangladesh",
+  "persona": {...},
+  "model": "...",
+  "timestamp": "..."
+}
+                    </pre>
+                </div>
+                
+                <div class="card">
+                    <h3>সিস্টেম সোভেরেন্টি - System Sovereignty</h3>
+                    <ul class="feature-list">
+                        <li>• কাস্টম হেডার: X-Powered-By</li>
+                        <li>• আইডেন্টিটি এ্যাঙ্করিং: সিস্টেম প্রম্পট</li>
+                        <li>• ম্যানিফেস্ট ফাইল: identity.json</li>
+                        <li>• ব্র্যান্ডিং: UI এবং API লেভেলে</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="center-btn">
+            <button class="btn" onclick="alert('জোম্বিকোডার সিস্টেম ডকুমেন্টেশন সফলভাবে পড়া হয়েছে!')">পারসোনা তৈরি করুন</button>
+        </div>
+
+        <div class="section">
+            <h2>📞 যোগাযোগ ও সাপোর্ট - Contact & Support</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>নির্মাতা - Creator</h3>
+                    <p><strong>নাম:</strong> সাহোন স্রাবন</p>
+                    <p><strong>সংগঠন:</strong> ডেভেলপার জোন</p>
+                    <p><strong>অবস্থান:</strong> ঢাকা, বাংলাদেশ</p>
+                    <p><strong>যোগাযোগ:</strong> infi@zombiecoder.my.id</p>
+                </div>
+                
+                <div class="card">
+                    <h3>সিস্টেম তথ্য - System Info</h3>
+                    <p><strong>নাম:</strong> জোম্বিকোডার</p>
+                    <p><strong>ট্যাগলাইন:</strong> যেখানে কোড ও কথা বলে</p>
+                    <p><strong>লাইসেন্স:</strong> প্রোপ্রাইটারি - লোকাল ফ্রিডম প্রোটোকল</p>
+                    <p><strong>ওয়েবসাইট:</strong> https://zombiecoder.my.id/</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <h3>🎯 ভবিষ্যতের লক্ষ্য - Future Goals</h3>
+            <ul class="feature-list">
+                <li>• পূর্ণ স্ট্রিমিং সাপোর্ট বাস্তবায়ন</li>
+                <li>• উন্নত বাংলা ভাষা প্রসেসিং</li>
+                <li>• মাল্টি-মোডাল এআই ইন্টিগ্রেশন</li>
+                <li>• রিয়েল-টাইম কোড এক্সিকিউশন</li>
+                <li>• অফলাইন ফাংশনালিটি উন্নত করা</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

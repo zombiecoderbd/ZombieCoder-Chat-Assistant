@@ -1,0 +1,6 @@
+{
+    "editor.cursorSmoothCaretAnimation": "on",
+    "remote.SSH.localServerDownload": "auto",
+    "basedpyright.analysis.inlayHints.callArgumentNames": true,
+    "basedpyright.analysis.inlayHints.callArgumentNamesMatching": true
+}
